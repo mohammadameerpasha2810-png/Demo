@@ -2,16 +2,95 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Home page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Homepage</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+        }
+
+        header{
+            background:#333;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav{
+            background:#444;
+            padding:10px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+        }
+
+        .hero{
+            padding:80px 20px;
+            text-align:center;
+            background:white;
+        }
+
+        .hero h1{
+            font-size:40px;
+            margin-bottom:10px;
+        }
+
+        .hero p{
+            color:#666;
+            margin-bottom:20px;
+        }
+
+        button{
+            padding:12px 25px;
+            border:none;
+            background:#0078ff;
+            color:white;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        footer{
+            background:#333;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:40px;
+        }
+    </style>
 </head>
+<body>
 
-<frameset rows="30%,*" frameborder="0" border="0">
-    <frame src="top.html" name="topFrame" scrolling="no" noresize>
+<header>
+    <h1>Welcome to My Website</h1>
+</header>
 
-    <frameset cols="20%,80%" frameborder="0" border="0">
-        <frame src="left.html" name="leftFrame" scrolling="auto">
-        <frame src="right.html" name="rightFrame" scrolling="auto">
-    </frameset>
-</frameset>
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+</nav>
 
+<section class="hero">
+    <h1>Hello, I'm Ameer</h1>
+    <p>Aspiring Software Engineer | Cloud & DevOps Learner</p>
+    <button>Learn More</button>
+</section>
+
+<footer>
+    <p>© 2026 Ameer. All Rights Reserved.</p>
+</footer>
+
+</body>
 </html>
